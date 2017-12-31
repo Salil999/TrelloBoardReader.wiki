@@ -1,5 +1,5 @@
 # Documentation
-There are three main components to this module: A board, lists, and cards (similar to how Trello is set up)
+There are three main components to this module: A board, lists, and cards (similar to how Trello is set up). If necessary, you can also look at Trello's [official documentation](https://developers.trello.com/v1.0/reference).
 
 ## Boards
 * `get_board_name()`
